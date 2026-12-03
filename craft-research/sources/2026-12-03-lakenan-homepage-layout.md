@@ -6,6 +6,7 @@
 - **Commercial:** sells the email-gated Website Copy Planner (plug at [5:01]) and her retired templates ([10:58]). Her description: "StoryBrand Certified messaging guide", "over 150 websites for coaches".
 - **Reading doc:** https://claude.ai/artifact/9U3xxEzsnQ6vRLpyVa9ZeF
 - **Pictures:** her wireframe and the client site ("Dana Owen" in the captions) are on screen only.
+- **Real-site references:** `img/2026-12-03-homepage-proof/`, captured 2026-12-03 from the live sites. StoryWorks (storyworks.marketing, a certified StoryBrand guide) shows the whole wireframe in order: 01 hero, 02 "not ready to talk yet?" second action, 03 stakes, 04 value (three benefits), 05 guide with a testimonial signed by role, 07 plan in three steps, 09 a pricing page with "every service, every price" (the counter-example to her "hide the price"). 02 is Lakenan's own lead generator (copy planner), whose tablet mockup shows her wireframe. 10 is the NN/g price article. Used in `proofs/2026-12-03-homepage-layout-checked.html`.
 - **Transcript:** not stored. Pull again with `video_id: UujL8SANUis`.
 
 ## The rule [0:00]

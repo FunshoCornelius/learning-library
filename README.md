@@ -40,6 +40,7 @@ Add a new track folder (same shape: `README.md`, `sources/`) only when a resourc
 | 2026-12-03 | Sajid, "The Easy Way to Fix Messy UIs" ([video](https://youtu.be/FAGDMbL5SHQ)) | craft | [notes](craft-research/sources/2026-12-03-sajid-cards-fix-messy-uis.md) |
 | 2026-12-03 | Jennie Lakenan, "What Gives AI-Generated Websites Away?" ([video](https://youtu.be/eqrWkPWr8d0)) and the 12 sources she cites | craft | [notes](craft-research/sources/2026-12-03-lakenan-ai-website-tells.md) |
 | 2026-12-03 | Jennie Lakenan, white space has four jobs ([video](https://youtu.be/SJI-vAgW_m4)) and its sources | craft | [notes](craft-research/sources/2026-12-03-lakenan-white-space.md) |
+| 2026-12-03 | Jennie Lakenan, homepage layout ([video](https://youtu.be/UujL8SANUis)), checked against StoryBrand, NN/g and the research behind her claims | craft | [notes](craft-research/sources/2026-12-03-lakenan-homepage-layout.md) |
 | 2026-12-03 | Chase AI, 10 GitHub repos for designing with Claude ([video](https://youtu.be/N-vO8lhdxS4)) | builder | [notes](builder-tools/sources/2026-12-03-chase-ai-10-design-repos.md) |
 
 ## Set up on a new machine

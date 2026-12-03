@@ -21,7 +21,10 @@ Status is `open`, `in progress`, `done` or `dropped`. Put findings in `sources/<
 | B3 | Inputs beyond typing: screenshots with annotations, voice, and video for motion ("how should I prompt this animation?"). | The model gets more of what we mean per minute of effort. | open |
 | B4 | What goes where: `DESIGN.md` (start of a project), `CLAUDE.md` (thin, read every turn), memory ("remember this" for project patterns). Write our own rule down. | We already do this without a stated rule, so things land in the wrong place. | open |
 | B5 | Image-model-first UI exploration, then screenshot to HTML. Compare with our `imagegen-frontend-*` skills and Figma-first flow. | Fast way to explore several directions before code, which is step 4 of the craft process. | open |
+| B6 | A scored critique gate like `/jury` (juliobsz/skills): read how it scores, then write our own version with categories from each brand's point of view, a pass mark and an automatic redo. | Makes step 5 of the craft process hard to skip, without grading toward award-site taste. | open |
+| B7 | Refresh and compare our design skills: our Taste Skill install is the old four-skill layout (repo now ships one `taste-skill`); try Hallmark once; decide whether React Bits (check its licence) or Oil Motion fits a real page. | Out-of-date skills give out-of-date output; more skills than we use is noise. | open |
 
 ## Session log
 
 - **2026-10-13.** Split off from craft research. Wrote `sources/2026-10-13-meng-to-dive-club.md` and threads B1 to B5.
+- **2026-12-03.** Moved into the learning library. Watched Chase AI's 10 design repos for Claude (captions via DataForSEO); checked all 12 repos with `gh api`. Notes in `sources/2026-12-03-chase-ai-10-design-repos.md`. Craft `process.md` step 5 gained the scored-gate idea. Added B6 (our own jury gate) and B7 (refresh design skills).

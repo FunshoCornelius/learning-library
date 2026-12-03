@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The StoryBrand homepage, fact-checked</title>
+<meta name="description" content="Jennie Lakenan's StoryBrand homepage layout checked against the research: the order holds, two rules fail, and how the learning library shaped this page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · shape: Long Document · genre: editorial · theme: Almanac (deal 1/3, seed blog-post-fact-checks-popular-cc75·651aeafb·2026-12-03·r0) · job: read · draw: none (words-only post)
+ * hero: Stage, head left, the proof sheet right · nav: wordmark only · footer: sources list · imagery: none · signature: the homepage wireframe printed as a ledger, each section stamped with its verdict
+ * axes: mid/grotesk-sans/chromatic-magenta · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E5 S4 R4 V4 · weakest: P, a fact-check is word-heavy; carried the facts in ruled tables, cut every row to its shortest true form */
+/* Hallmark · waive 49b · the wrapping link is a real source's full title in the footer citations · a citation keeps its exact title */
+:root{
+  color-scheme:light;
+  --space-2xs:4px;--space-xs:8px;--space-sm:12px;--space-md:16px;--space-lg:24px;--space-xl:40px;--space-2xl:64px;--space-3xl:96px;--section-gap:120px;--section-gap-l:160px;
+  --gutter:max(5vw,16px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));
+  --text-xs:0.8125rem;--text-sm:0.875rem;--text-md:1.0625rem;--text-title:clamp(1.25rem,0.75vw + 0.875rem,1.5rem);--text-section:clamp(1.875rem,2vw + 1rem,2.75rem);--text-display:clamp(2.5rem,4vw + 1rem,4.25rem);--text-lead:clamp(1.125rem,0.35vw + 1rem,1.3125rem);--text-figure:clamp(2.25rem,3vw + 1rem,3.25rem);
+  --container:1240px;--gap-columns:48px;
+  --color-paper:oklch(84% 0.012 245);--color-paper-2:oklch(81% 0.012 245);
+  --color-ink:oklch(16% 0.020 245);--color-ink-2:oklch(24% 0.018 245);--color-muted:oklch(38% 0.016 245);--color-muted-on-ink:oklch(78% 0.012 245);
+  --color-rule:oklch(73% 0.013 240);--color-rule-2:oklch(32% 0.018 240);
+  --color-accent:oklch(45% 0.180 350);--color-accent-2:oklch(37% 0.160 350);--color-accent-ink:oklch(97% 0.006 245);--color-focus:oklch(46% 0.190 350);
+  --color-sheet:oklch(93.5% 0.008 245);
+  --font-display:"Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;
+  --font-body:"Newsreader",ui-serif,Georgia,serif;
+  --font-outlier:"IBM Plex Mono",ui-monospace,monospace;
+  --radius-pill:2px;--rule-hair:1px;--rule-bar:2px;--tracking-display:-0.02em;
+}
+/* VOICE work: a post to read, declarative and dated
+   IDEA a reference book's printed page: the homepage set as a ledger and marked like a proof
+   PICTURE the proof sheet: nine sections top to bottom, each with its verdict, fails in magenta
+   COLOUR slate paper, pale sheet, blue-black ink, one deep magenta for what fails
+   TYPE Hanken Grotesk heads, Newsreader prose, IBM Plex Mono figures
+   LAYOUT laptop: head and action left, sheet right; phone: head, action, sheet, then the post */
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html,body{overflow-x:clip}
+html{scrollbar-color:var(--color-muted) var(--color-paper);scroll-padding-top:var(--space-xl)}
+body{margin:0;background:var(--color-paper);color:var(--color-ink-2);font-family:var(--font-body);font-size:var(--text-md);line-height:1.55;-webkit-font-smoothing:antialiased}
+::selection{background:color-mix(in oklab,var(--color-accent) 22%,transparent);color:var(--color-ink)}
+:focus-visible{outline:2px solid var(--color-focus);outline-offset:2px}
+a{color:var(--color-ink);text-decoration-color:var(--color-accent);text-decoration-thickness:1px;text-underline-offset:0.15em}
+a:hover{text-decoration-thickness:2px}
+h1,h2,h3{margin:0;font-family:var(--font-display);font-weight:600;color:var(--color-ink);letter-spacing:var(--tracking-display);line-height:1.05;overflow-wrap:break-word;min-width:0;text-wrap:balance}
+h1{font-size:var(--text-display);letter-spacing:-0.035em;line-height:0.95;max-width:12ch}
+h2{font-size:var(--text-section);max-width:24ch;padding-bottom:var(--space-sm);border-bottom:var(--rule-bar) solid var(--color-rule-2);margin-bottom:var(--space-lg)}
+h3{font-size:var(--text-title);line-height:1.2}
+p{margin:0 0 var(--space-md);max-width:65ch;text-wrap:pretty}
+.container{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
+.sec{padding-top:var(--section-gap)}
+.mast{padding-block:var(--space-md);font-family:var(--font-display);font-weight:600;color:var(--color-ink)}
+.mast div{border-bottom:var(--rule-hair) solid var(--color-rule-2);padding-bottom:var(--space-md)}
+.mast span{font-family:var(--font-body);font-weight:400;color:var(--color-muted);margin-left:var(--space-xs)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:var(--gap-columns);align-items:center;min-height:min(calc(100svh - 64px),820px);padding-block:var(--space-xl)}
+.lead{font-size:var(--text-lead);line-height:1.45;max-width:40ch;margin-top:var(--space-lg)}
+.acts{display:flex;flex-wrap:wrap;gap:var(--space-sm);margin-top:var(--space-xl)}
+.btn{display:inline-block;padding:var(--space-sm) var(--space-lg);border:var(--rule-hair) solid var(--color-ink);border-radius:var(--radius-pill);font:500 var(--text-sm)/1 var(--font-display);color:var(--color-ink);text-decoration:none;background:transparent}
+.btn:hover{background:var(--color-paper-2)}
+.btn:active{transform:translateY(1px)}
+.btn--primary{background:var(--color-accent);border-color:var(--color-accent);color:var(--color-accent-ink)}
+.btn--primary:hover{background:var(--color-accent-2)}
+.sheet{margin:0;background:var(--color-sheet);border-top:var(--rule-bar) solid var(--color-ink);padding:var(--space-lg)}
+.sheet-head{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-md);margin-bottom:var(--space-sm)}
+.sheet-title{margin:0;font:600 var(--text-title)/1.2 var(--font-display);letter-spacing:var(--tracking-display);color:var(--color-ink)}
+.sheet-head span,.cap{font-size:var(--text-xs);color:var(--color-muted);font-style:italic}
+.cap{margin:var(--space-sm) 0 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th{font:500 var(--text-sm)/1.3 var(--font-body);color:var(--color-muted);text-align:left;padding:var(--space-xs) var(--space-sm) var(--space-xs) 0;border-bottom:var(--rule-bar) solid var(--color-rule-2)}
+td{border-top:var(--rule-hair) solid var(--color-rule);padding:var(--space-sm) var(--space-sm) var(--space-sm) 0;vertical-align:top}
+.n{font-family:var(--font-outlier);font-variant-numeric:tabular-nums;color:var(--color-muted);width:2.2em}
+.proof td{padding-block:var(--space-xs)}
+.verdict{white-space:nowrap;text-align:right;color:var(--color-muted)}
+.fail{color:var(--color-accent);font-weight:500}
+.hold{color:var(--color-ink);font-weight:500}
+.cut td:not(.n):not(.verdict){text-decoration:line-through;text-decoration-color:var(--color-accent)}
+.new{font-size:var(--text-xs);color:var(--color-muted);font-style:italic;margin-left:var(--space-xs)}
+.wide td:first-child{width:28%;color:var(--color-ink);font-weight:500}
+.from a{white-space:nowrap}
+.tally{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-md);margin-bottom:var(--space-xl);border-bottom:var(--rule-hair) solid var(--color-rule)}
+.tally div{padding-bottom:var(--space-md)}
+.tally b{display:block;font:500 var(--text-figure)/1 var(--font-outlier);letter-spacing:-0.04em;color:var(--color-ink)}
+.tally .fail b{color:var(--color-accent)}
+.tally span{font-size:var(--text-sm);color:var(--color-muted)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--gap-columns)}
+.band-ink{background:var(--color-ink);color:var(--color-paper);margin-top:var(--section-gap-l);padding-block:var(--space-3xl)}
+.band-ink h2{color:var(--color-sheet);border-color:var(--color-muted-on-ink)}
+.band-ink h3{color:var(--color-sheet);margin-bottom:var(--space-2xs)}
+.band-ink li{color:var(--color-muted-on-ink)}
+ol,ul{margin:0;padding-left:1.2em}
+li{margin-bottom:var(--space-xl);max-width:62ch}
+li:last-child{margin-bottom:0}
+.li-p{margin:0}
+.src li{font-size:var(--text-sm);margin-bottom:var(--space-xs)}
+footer{padding-top:var(--section-gap);padding-bottom:var(--space-2xl)}
+footer>div{border-top:var(--rule-bar) solid var(--color-rule-2);padding-top:var(--space-xl)}
+summary{cursor:pointer;list-style-position:outside}
+summary h2{display:inline}
+footer h2{font-size:var(--text-title);border:0;padding:0;margin-bottom:var(--space-md)}
+.note{font-size:var(--text-sm);color:var(--color-muted);margin-top:var(--space-lg)}
+@media(max-width:900px){.hero,.cols{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.tally{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sheet{padding:var(--space-md)}.stack thead{display:none}.stack tr{display:grid;padding-block:var(--space-sm);border-top:var(--rule-hair) solid var(--color-rule)}.stack td{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:var(--space-sm);border:0;padding:var(--space-2xs) 0;width:auto;text-align:left}.stack td::before{content:attr(data-l);color:var(--color-muted);font-size:var(--text-xs);font-weight:400}.wide td:first-child{width:auto}}
+</style>
+</head>
+<body>
+
+<div class="container mast"><div>Learning library <span>Notes from what we watch and read</span></div></div>
+
+<header class="container hero">
+  <div>
+    <h1>The StoryBrand homepage, fact-checked</h1>
+    <p class="lead">The section order holds up; two of its rules fail.</p>
+    <div class="acts">
+      <a class="btn btn--primary" href="#checks">See the nine checks</a>
+      <a class="btn" href="https://youtu.be/UujL8SANUis">Watch the video</a>
+    </div>
+  </div>
+  <figure class="sheet" aria-labelledby="proof-title">
+    <div class="sheet-head"><p class="sheet-title" id="proof-title">The homepage, top to bottom</p><span>Lakenan, 22 April 2026</span></div>
+    <table class="proof">
+      <thead><tr><th>#</th><th>Section</th><th class="verdict">Verdict on its claims</th></tr></thead>
+      <tbody>
+        <tr><td class="n">1</td><td>Hero</td><td class="verdict">No claim</td></tr>
+        <tr><td class="n">2</td><td>Lead generator<span class="new">added</span></td><td class="verdict">Holds with limits</td></tr>
+        <tr><td class="n">3</td><td>Negative stakes</td><td class="verdict">Not tested</td></tr>
+        <tr><td class="n">4</td><td>Value proposition</td><td class="verdict">Holds with limits</td></tr>
+        <tr><td class="n">5</td><td>Empathy and authority</td><td class="verdict">No claim</td></tr>
+        <tr><td class="n">6</td><td>Testimonials</td><td class="verdict">Holds with limits</td></tr>
+        <tr><td class="n">7</td><td>The plan</td><td class="verdict fail">Fails</td></tr>
+        <tr><td class="n">8</td><td>Explanatory paragraph</td><td class="verdict">No claim</td></tr>
+        <tr class="cut"><td class="n">9</td><td>Price choices<span class="new">dropped</span></td><td class="verdict fail">Fails</td></tr>
+      </tbody>
+    </table>
+    <figcaption class="cap">StoryBrand’s wireframe as Jennie Lakenan teaches it. She adds section 2 and drops section 9.</figcaption>
+  </figure>
+</header>
+
+<section class="container sec" aria-labelledby="layout">
+  <h2 id="layout">Each section answers the visitor’s next question</h2>
+  <p>Lakenan, a StoryBrand guide with over 150 coach sites, has one rule: every section moves the visitor to book a call or join the list.</p>
+  <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>#</th><th>Section</th><th>The visitor asks</th><th>What goes in</th></tr></thead>
+      <tbody>
+        <tr><td class="n" data-l="#">1</td><td data-l="Section">Hero</td><td data-l="Asks">Am I in the right place?</td><td data-l="Goes in">Who they want to become, the offer, one button.</td></tr>
+        <tr><td class="n" data-l="#">2</td><td data-l="Section">Lead generator</td><td data-l="Asks">I am not ready. Now what?</td><td data-l="Goes in">A free guide for an email.</td></tr>
+        <tr><td class="n" data-l="#">3</td><td data-l="Section">Negative stakes</td><td data-l="Asks">Do they get my problem?</td><td data-l="Goes in">Life without the service, in bullets.</td></tr>
+        <tr><td class="n" data-l="#">4</td><td data-l="Section">Value proposition</td><td data-l="Asks">What changes if I hire them?</td><td data-l="Goes in">Three benefits, not features.</td></tr>
+        <tr><td class="n" data-l="#">5</td><td data-l="Section">Empathy and authority</td><td data-l="Asks">Are they qualified?</td><td data-l="Goes in">Their pain, then your training.</td></tr>
+        <tr><td class="n" data-l="#">6</td><td data-l="Section">Testimonials</td><td data-l="Asks">Who else says so?</td><td data-l="Goes in">A name, a title the reader matches.</td></tr>
+        <tr><td class="n" data-l="#">7</td><td data-l="Section">The plan</td><td data-l="Asks">What happens next?</td><td data-l="Goes in">Three simple steps.</td></tr>
+        <tr><td class="n" data-l="#">8</td><td data-l="Section">Explanatory paragraph</td><td data-l="Asks">Why act now?</td><td data-l="Goes in">Sections 1 to 7 in one paragraph.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="container sec" id="checks" aria-labelledby="claims">
+  <h2 id="claims">Nine claims, checked</h2>
+  <div class="tally">
+    <div><b>1</b><span>holds</span></div>
+    <div><b>4</b><span>hold with limits</span></div>
+    <div class="fail"><b>2</b><span>fail</span></div>
+    <div><b>2</b><span>not tested</span></div>
+  </div>
+  <div class="scroll">
+    <table class="stack wide">
+      <thead><tr><th>Her claim</th><th>What the evidence says</th><th class="verdict">Verdict</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Claim">Keep the price for the call</td><td data-l="Evidence">Price is visitors’ “#1 info need”; they leave when it is hidden (NN/g 2013).</td><td class="verdict fail" data-l="Verdict">Fails</td></tr>
+        <tr><td data-l="Claim">911 proves we think in threes</td><td data-l="Evidence">AT&amp;T chose 911 in 1968 to be “easy-to-remember” (NPR).</td><td class="verdict fail" data-l="Verdict">Fails</td></tr>
+        <tr><td data-l="Claim">Brains are wired for threes</td><td data-l="Evidence">Three claims persuade best, only when the aim to persuade shows (Shu and Carlson 2014; Wang et al. 2022).</td><td class="verdict" data-l="Verdict">Holds with limits</td></tr>
+        <tr><td data-l="Claim">One service converts better</td><td data-l="Evidence">Average overload effect near zero (Scheibehenne 2010); real for unsure buyers (Chernev 2015).</td><td class="verdict" data-l="Verdict">Holds with limits</td></tr>
+        <tr><td data-l="Claim">Open loops pull people back</td><td data-l="Evidence">People resume tasks, but do not remember them better (Ghibellini and Meier 2025).</td><td class="verdict" data-l="Verdict">Holds with limits</td></tr>
+        <tr><td data-l="Claim">“People like me” testimonials win</td><td data-l="Evidence">Worked in 2008 (Goldstein et al.); failed to replicate in 2014 (Bohner and Schlüter).</td><td class="verdict" data-l="Verdict">Holds with limits</td></tr>
+        <tr><td data-l="Claim">Nobody reads long paragraphs</td><td data-l="Evidence">Users read at most 28% of the words (Nielsen 2008).</td><td class="verdict hold" data-l="Verdict">Holds</td></tr>
+        <tr><td data-l="Claim">Describe the problem best and win</td><td data-l="Evidence">A saying credited to Jay Abraham; no source found.</td><td class="verdict" data-l="Verdict">Not tested</td></tr>
+        <tr><td data-l="Claim">A second button keeps the unready</td><td data-l="Evidence">Common practice; no test found.</td><td class="verdict" data-l="Verdict">Not tested</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="band-ink" aria-labelledby="take">
+  <div class="container cols">
+    <div>
+      <h2 id="take">Take the order, not the look</h2>
+    </div>
+    <ol>
+      <li><h3>List the visitor’s questions, top to bottom</h3><p class="li-p">Give each section one. A section with no question goes.</p></li>
+      <li><h3>Do not copy the wireframe’s look</h3><p class="li-p">Shared defaults are why sites look alike.</p></li>
+      <li><h3>Show a price, or prices for typical jobs</h3><p class="li-p">Hiding it sends visitors to a competitor.</p></li>
+      <li><h3>Give the unready visitor a second action</h3><p class="li-p">A guide by email; save or a price alert in a store.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="container sec" aria-labelledby="shaped">
+  <h2 id="shaped">How the library shaped this page</h2>
+  <p>Each choice on this page comes from a note in the learning library.</p>
+  <div class="scroll">
+    <table class="stack wide">
+      <thead><tr><th>On this page</th><th>The rule</th><th>From</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Page">Sections in the reader’s order</td><td data-l="Rule">Give each section one visitor question.</td><td class="from" data-l="From"><a href="../sources/2026-12-03-lakenan-homepage-layout.md">Homepage layout</a></td></tr>
+        <tr><td data-l="Page">A sparse hero, dense tables</td><td data-l="Rule">Space follows the decision.</td><td class="from" data-l="From"><a href="../sources/2026-12-03-lakenan-white-space.md">White space</a></td></tr>
+        <tr><td data-l="Page">Tight rows, wide section gaps</td><td data-l="Rule">Every gap groups or separates.</td><td class="from" data-l="From"><a href="../sources/2026-12-03-lakenan-white-space.md">White space</a></td></tr>
+        <tr><td data-l="Page">Claims in rows, not cards</td><td data-l="Rule">Comparing wants rows.</td><td class="from" data-l="From"><a href="../sources/2026-12-03-sajid-cards-fix-messy-uis.md">Sajid, cards</a></td></tr>
+        <tr><td data-l="Page">Magenta only where a rule fails</td><td data-l="Rule">One element answers another.</td><td class="from" data-l="From"><a href="../sources/2026-12-03-lakenan-ai-website-tells.md">AI tells</a></td></tr>
+        <tr><td data-l="Page">No capital labels, gradients or dashes</td><td data-l="Rule">Fix the structure, not only the tells.</td><td class="from" data-l="From"><a href="../sources/2026-12-03-lakenan-ai-website-tells.md">AI tells</a></td></tr>
+        <tr><td data-l="Page">A dealt theme, not a default</td><td data-l="Rule">Shared defaults make sameness.</td><td class="from" data-l="From"><a href="../process.md">Process, step 2</a></td></tr>
+        <tr><td data-l="Page">“Not tested” instead of a guess</td><td data-l="Rule">Every claim has someone who confirmed it.</td><td class="from" data-l="From"><a href="../process.md">Zombie check</a></td></tr>
+        <tr><td data-l="Page">Our own checks as the content</td><td data-l="Rule">The swap test.</td><td class="from" data-l="From"><a href="../sources/2026-10-13-katie-dill-zombie-ui.md">Katie Dill</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer class="container" aria-labelledby="sources">
+  <div>
+    <details>
+    <summary><h2 id="sources">Sources (11)</h2></summary>
+    <ul class="src">
+      <li>Jennie Lakenan, <a href="https://youtu.be/UujL8SANUis">Steal This Homepage Layout That Gets Clients To Buy Instantly</a>, 22 April 2026. Read from the captions.</li>
+      <li>Miller and Peterson, Marketing Made Simple (2020), wireframe as set out by <a href="https://www.agencyboon.com/blog/storybrand-websites/">Agency Boon</a> and <a href="https://storyworks.marketing/storybrand-website-wireframe">StoryWorks</a>.</li>
+      <li>Shu and Carlson, <a href="https://doi.org/10.1509/jm.11.0504">When Three Charms but Four Alarms</a>, Journal of Marketing, 2014. Abstract.</li>
+      <li>Wang et al., <a href="https://doi.org/10.1002/jcpy.1256">When the “Charm of Three” Fades</a>, Journal of Consumer Psychology, 2022. Abstract.</li>
+      <li>NPR, <a href="https://www.npr.org/2008/02/17/19128150/911-has-been-emergency-number-for-forty-years">911 has been emergency number for forty years</a>, 2008.</li>
+      <li>NN/g, <a href="https://www.nngroup.com/articles/show-price/">State the Price to Give B2B Sites a Competitive Advantage</a>, 2013; <a href="https://www.nngroup.com/articles/show-prices-for-common-scenarios/">Show Prices for Common Scenarios</a>.</li>
+      <li>Scheibehenne, Greifeneder and Todd, <a href="https://edoc.unibas.ch/20586">Can There Ever Be Too Many Options?</a>, Journal of Consumer Research, 2010.</li>
+      <li>Chernev, Böckenholt and Goodman, <a href="https://www.kellogg.northwestern.edu/academics-research/research/detail/2015/when-product-assortment-leads-to-choice-overload-a-conceptual/">Choice overload: a conceptual review and meta-analysis</a>, 2015. Abstract.</li>
+      <li>Ghibellini and Meier, <a href="https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html">Interruption, recall and resumption</a>, Humanities and Social Sciences Communications, 2025. Abstract.</li>
+      <li>Goldstein, Cialdini and Griskevicius, A Room with a Viewpoint, Journal of Consumer Research, 2008; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4118982/">Bohner and Schlüter</a>, PLOS ONE, 2014.</li>
+      <li>Nielsen, <a href="https://www.nngroup.com/articles/how-little-do-users-read/">How Little Do Users Read?</a>, NN/g, 2008.</li>
+    </ul>
+    </details>
+    <p class="note">Written 3 December 2026. Full notes: <a href="../sources/2026-12-03-lakenan-homepage-layout.md">the library note</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

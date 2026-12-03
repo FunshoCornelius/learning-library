@@ -162,7 +162,7 @@ Answer each with a specific yes. "Sort of" is a no.
 - [ ] Read every metaphor in the copy literally. Does the picture still make sense? (Same source.)
 - [ ] On storefront copy for expensive products, is "AI" used as a selling word? It lowers trust and purchase intent most for high-risk buys such as electronics. Name the benefit instead. (Cicek et al. 2024, same source.)
 - [ ] Is a price or a price range visible? Where the price varies by job, are prices for typical jobs shown? Price is visitors' first information need, and people leave for competitors when it's hidden (NN/g 2013; `sources/2026-12-03-lakenan-homepage-layout.md`, where her "keep it for the call" advice fails).
-- [ ] Does each testimonial say who the person is in terms the reader can match (a role, a situation, a place), not only a name? (Same source.)
+- [ ] Does each testimonial say who the person is in terms the reader can match (a role, a situation, a place), not only a name? This is cheap to do, but the evidence is mixed: the "people like me" norm effect did not replicate in Bohner & Schlüter 2014. (Same source.)
 - [ ] Is there a written list of what we left out on purpose?
 - [ ] Is there one detail a user would screenshot or mention?
 - [ ] Do we know who owns it next month?

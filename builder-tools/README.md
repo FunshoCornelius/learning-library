@@ -28,3 +28,4 @@ Status is `open`, `in progress`, `done` or `dropped`. Put findings in `sources/<
 
 - **2026-10-13.** Split off from craft research. Wrote `sources/2026-10-13-meng-to-dive-club.md` and threads B1 to B5.
 - **2026-12-03.** Moved into the learning library. Watched Chase AI's 10 design repos for Claude (captions via DataForSEO); checked all 12 repos with `gh api`. Notes in `sources/2026-12-03-chase-ai-10-design-repos.md`. Craft `process.md` step 5 gained the scored-gate idea. Added B6 (our own jury gate) and B7 (refresh design skills).
+- **2026-12-03.** Watched Griffin Wooldridge, 6 UI libraries (captions). Checked BoardUI (MIT; its `init` swaps font, icons and primitives) and Animate UI (MIT + Commons Clause). Used for Pricewire: pick parts, keep our stack, own look in the Blessing tone. Notes in `sources/2026-12-03-griffin-wooldridge-6-ui-libraries.md`.

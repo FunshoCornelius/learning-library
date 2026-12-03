@@ -17,7 +17,7 @@
 All three cover the whole design process, not one component. How he picks:
 
 - **Site already built → Impeccable** ([pbakaus/impeccable](https://github.com/pbakaus/impeccable), ~121k stars, Apache-2.0). The reason is the in-browser editor: select a component and see versions A, B, C next to the original. "For someone who kind of needs to see all these design things visually, this is huge." **We have it**, with the live mode set up.
-- **New site, want something off the beaten path → Taste Skill** ([Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), ~125k, MIT). "Furthest away from the average output", and strong on big-image heroes. **We have an older install**: `design-taste-frontend`, `design-taste-frontend-v1`, `gpt-taste`, `stitch-design-taste` in `~/.agents/skills` come from this repo. The repo now ships one `skills/taste-skill` folder, so our copy is out of date.
+- **New site, want something off the beaten path → Taste Skill** ([Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), ~125k, MIT). "Furthest away from the average output", and strong on big-image heroes. **We have it, current**: `design-taste-frontend` tracks `skills/taste-skill`, and its folder hash matched the repo on 2026-12-03. Twelve other skills we installed from this repo on 2026-07-27 (`gpt-taste`, `stitch-design-taste`, `design-taste-frontend-v1`, `imagegen-frontend-*`, `redesign-existing-projects` and more) point at folders the repo no longer has, so they will not get updates.
 - **New site, want templates to pick from → Hallmark** ([Nutlope/hallmark](https://github.com/Nutlope/hallmark), ~66k, MIT). About 50 templates; you can edit after. **Not installed.**
 
 ## 2. /awwwards and /jury [3:35]

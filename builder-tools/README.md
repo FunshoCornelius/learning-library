@@ -1,0 +1,27 @@
+# Builder tools
+
+How we build our own tools and workflows around agents: local knowledge bases, saved prompts, and how we talk to models. Separate from `craft-research/`, which is about what we build. This track is about how we build it.
+
+Started 2026-10-13 from Meng To's Dive Club interview. Not urgent. Pick it up when a workflow pain is worth fixing.
+
+## Files
+
+| Path | What it holds |
+| --- | --- |
+| `sources/` | One notes file per thing read or watched, dated. Notes and short quotes only. |
+
+## Threads
+
+Status is `open`, `in progress`, `done` or `dropped`. Put findings in `sources/<date>-<slug>.md` and log the session below.
+
+| ID | Thread | Why it matters to us | Status |
+| --- | --- | --- | --- |
+| B1 | What tool would we build first? Our `docs/` folders, work log, decks and memory are already a local markdown base that agents read and write. Find the repeated pain that a small UI over it would fix. | Meng's point is that building the tool shows you new ways to work. We have the data layer already. | open |
+| B2 | A preset prompt library: saved, named prompts for jobs we repeat (product photo cleanup, hero comps, standup deck slides, Figma handover). | Reusable presets turn one good result into a repeatable one, and they hold our own taste instead of a generic skill's. | open |
+| B3 | Inputs beyond typing: screenshots with annotations, voice, and video for motion ("how should I prompt this animation?"). | The model gets more of what we mean per minute of effort. | open |
+| B4 | What goes where: `DESIGN.md` (start of a project), `CLAUDE.md` (thin, read every turn), memory ("remember this" for project patterns). Write our own rule down. | We already do this without a stated rule, so things land in the wrong place. | open |
+| B5 | Image-model-first UI exploration, then screenshot to HTML. Compare with our `imagegen-frontend-*` skills and Figma-first flow. | Fast way to explore several directions before code, which is step 4 of the craft process. | open |
+
+## Session log
+
+- **2026-10-13.** Split off from craft research. Wrote `sources/2026-10-13-meng-to-dive-club.md` and threads B1 to B5.

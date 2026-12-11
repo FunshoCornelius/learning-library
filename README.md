@@ -43,6 +43,7 @@ Add a new track folder (same shape: `README.md`, `sources/`) only when a resourc
 | 2026-12-03 | Jennie Lakenan, homepage layout ([video](https://youtu.be/UujL8SANUis)), checked against StoryBrand, NN/g and the research behind her claims | craft | [notes](craft-research/sources/2026-12-03-lakenan-homepage-layout.md) |
 | 2026-12-03 | Chase AI, 10 GitHub repos for designing with Claude ([video](https://youtu.be/N-vO8lhdxS4)) | builder | [notes](builder-tools/sources/2026-12-03-chase-ai-10-design-repos.md) |
 | 2026-12-03 | Griffin Wooldridge, 6 UI libraries that make AI designs look custom ([video](https://youtu.be/EDSh-qFHUQA)), BoardUI and Animate UI licences checked | builder | [notes](builder-tools/sources/2026-12-03-griffin-wooldridge-6-ui-libraries.md) |
+| 2026-12-11 | Promo video for a website: Google ABCDs, NN/g video usability, Meta sound-off, Wistia length data, Schwartz's awareness stages, reference galleries | craft | [notes](craft-research/sources/2026-12-11-promo-video-copy-references.md) |
 
 ## Set up on a new machine
 

@@ -73,3 +73,14 @@ From `2026-12-03-lakenan-ai-website-tells.md`:
 
 - No video watched yet for this track. A good next source: a director or editor on pacing and the first 5 seconds.
 - Our own brands may need this too (store and product videos). Not raised as a thread until there is a video to make.
+
+## Regulated products: a betting-related video in Nigeria (added same day)
+
+The friend's site turned out to be a football prediction app for Nigeria (18+). It is not a bookmaker, but it shows bookmaker prices. What carries over to any gambling-adjacent video:
+
+- **Own site and channels are the easy part; paid ads are restricted.** Meta needs written authorization for gambling ads, including "landing pages that contain promotions for online gambling", "such as aggregator or affiliate sites" ([Meta policy](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/gambling-games/)). Google needs a licence from an eligible Nigerian state (Cross River, Ekiti, Enugu, Imo, Lagos, Oyo) and certification ([Google policy](https://support.google.com/adspolicy/answer/15132179?hl=en), [Nigeria update, Sept 2026](https://support.google.com/adspolicy/answer/18290025?hl=en)). Neither page says how tips or prediction sites are treated.
+- **ARCON vets ads before they run**; ARCON and 25 state regulators agreed one gaming-ad framework from 2026-04-01; states license betting since the Supreme Court ruling of November 2024 ([CliqBetter, 2026-11-27](https://cliqbetter.com/nigeria-betting-advertising-rules/), an ad network that sells gambling traffic, so secondary). The "don't promote betting as a way to make money" rule is cited by [Gamble Aware NG](https://www.linkedin.com/posts/gamble-aware-ng_nigerias-responsible-gambling-rules-say-activity-7431958171214114816-iNOV); the rule text itself not found online.
+- **Stricter codes worth copying:** UK ASA bans people who seem under 25 from significant roles ([ASA PDF](https://www.asa.org.uk/static/uploaded/734c1499-850d-4d2f-88a441ffd1903b50.pdf)); the US AGA code bans "risk-free" language and any suggestion that success follows or that skill changes outcomes ([AGA code 2025](https://www.americangaming.org/wp-content/uploads/2025/12/Responsible-Gaming-Code-of-Conduct-2026.pdf)).
+- **The only-mine idea can be the compliance idea.** In a market full of "sure odds", honesty you can check (a public record with losses) is both the differentiator and the safe message. A testimonial says "I check my ticket now", never "I won".
+- **Reference for "expose the hidden margin":** Wise's hidden-fees campaign ([page](https://wise.com/campaign/hidden-fees-eu)). Anti-reference: the Meta Ad Library filtered to Nigeria for "sure odds".
+- The friend's doc gained a Betwisee section, a draft 70-second script, a rules table and a checklist (same link as above).
